@@ -25,6 +25,13 @@ class ChurchBasicSerializer(serializers.Serializer):
     subscription_end_date = serializers.DateTimeField(read_only=True, allow_null=True)
     grace_period_days = serializers.IntegerField(read_only=True, allow_null=True)
     bypass_subscription_check = serializers.BooleanField(read_only=True, allow_null=True)
+    # What the dashboard needs straight after sign-in: which modules are switched
+    # on (church.features['modules']) and the contact details it shows.
+    denomination = serializers.CharField(read_only=True)
+    address = serializers.CharField(read_only=True)
+    phone = serializers.CharField(read_only=True)
+    website = serializers.CharField(read_only=True)
+    features = serializers.JSONField(read_only=True)
 
 
 class UserSerializer(serializers.ModelSerializer):

@@ -34,3 +34,4 @@ tests.test_church_signup
 tests.test_initial_setup_removed
 tests.test_church_template
 tests.test_module_access
+tests.test_signin_church_details

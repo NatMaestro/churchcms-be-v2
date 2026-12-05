@@ -93,3 +93,7 @@ LOGGING = {
 
 
 
+
+# Error reporting - starts only when SENTRY_DSN is set
+from .error_reporting import init_error_reporting
+init_error_reporting()
